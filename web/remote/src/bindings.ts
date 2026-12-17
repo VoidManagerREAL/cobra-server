@@ -1,0 +1,23 @@
+// Re-exports the generated bindings the page uses.
+export type * from "../../../src/bindings/AccountStatus";
+export type * from "../../../src/bindings/BulkItem";
+export type * from "../../../src/bindings/BulkStage";
+export type * from "../../../src/bindings/ClientMetrics";
+export type * from "../../../src/bindings/InstanceState";
+export type * from "../../../src/bindings/LaunchTarget";
+export type * from "../../../src/bindings/Limits";
+export type * from "../../../src/bindings/ParsedInput";
+export type * from "../../../src/bindings/RemoteAccount";
+export type * from "../../../src/bindings/RemoteBulk";
+export type * from "../../../src/bindings/RemoteCommand";
+export type * from "../../../src/bindings/RemoteCrash";
+export type * from "../../../src/bindings/RemoteEvent";
+export type * from "../../../src/bindings/RemoteFavourite";
+export type * from "../../../src/bindings/RemoteGroup";
+export type * from "../../../src/bindings/RemoteInstance";
+export type * from "../../../src/bindings/RemotePage";
+export type * from "../../../src/bindings/RemotePreviewTarget";
+export type * from "../../../src/bindings/RemoteRole";
+export type * from "../../../src/bindings/RemoteSnapshot";
+export type * from "../../../src/bindings/RemoteTarget";
+export type * from "../../../src/bindings/SystemUsage";

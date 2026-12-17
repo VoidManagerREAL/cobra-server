@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Cobra's palette: the page's own Tailwind colours, so every lime accent and zinc grey in the
+   components takes Cobra's violet and greys. */
+@theme {
+  --color-lime-200: #e3d7ff;
+  --color-lime-300: #c9b3ff;
+  --color-lime-400: #8a5cff;
+  --color-lime-500: #7e4dff;
+  --color-lime-600: #6a35f5;
+  --color-zinc-50: #f4f1ff;
+  --color-zinc-100: #f4f1ff;
+  --color-zinc-200: #e2ddf5;
+  --color-zinc-300: #cbc5e3;
+  --color-zinc-400: #b3accf;
+  --color-zinc-500: #8f88ad;
+  --color-zinc-600: #4f4868;
+  --color-zinc-700: #322b52;
+  --color-zinc-800: #1b1730;
+  --color-zinc-900: #13101f;
+  --color-zinc-950: #0a0814;
+  --font-sans: "Onest Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(80% 45% at 0% 0%, rgb(126 77 255 / 0.18), transparent 70%),
+    radial-gradient(60% 40% at 100% 0%, rgb(200 107 255 / 0.08), transparent 70%),
+    #0a0814;
+  background-attachment: fixed;
+  color: #f4f1ff;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.glass-card {
+  background: rgba(19, 16, 31, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+/* Buttons press down a little, as in Cobra. */
+button:not(:disabled):active {
+  translate: 0 1px;
+}
+
+/* The name: "Void" in the brand gradient, "Manager" in white. */
+.wordmark {
+  font-family: "Unbounded Variable", var(--font-sans);
+  font-weight: 800;
+}
+.wordmark-accent {
+  background: linear-gradient(90deg, #7e4dff, #c86bff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-inline-end: 0.08em;
+}
